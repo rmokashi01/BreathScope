@@ -1,0 +1,7 @@
+{
+ "fusion": "dl_only",
+ "sqi_min_ok": 0.5,
+ "agree_sd": 4.0,
+ "selected_on": "BIDMC 5-fold CV (out-of-fold), lowest window MAE with coverage >= 90 %",
+ "selected_at": "2026-10-16T16:50:33"
+}

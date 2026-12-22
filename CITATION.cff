@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use BreathScope in your work, please cite it as below."
+title: "BreathScope: respiration extraction from the photoplethysmogram and multimodal stress detection"
+abstract: >-
+  Software of the M.Tech dissertation "Deep Learning-based Respiration Extraction from PPG for
+  Multimodal Stress Detection" (Government College of Engineering, Karad). It extracts the
+  breathing waveform and rate from a PPG pulse signal with three published methods and a proposed
+  quality-aware network, and uses the pulse and the breathing to detect stress.
+type: software
+authors:
+  - family-names: Mokashi
+    given-names: Rehan Imran
+    affiliation: "Government College of Engineering, Karad, India"
+    email: rehanmokashi786@gmail.com
+repository-code: "https://github.com/rmokashi01/BreathScope"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-22
+keywords:
+  - photoplethysmography
+  - respiratory rate
+  - respiration extraction
+  - deep learning
+  - stress detection
+  - wearable sensing
+  - biomedical signal processing

@@ -1,0 +1,5 @@
+# only needed to re-train the networks or rebuild the data from the raw datasets
+-r requirements.txt
+torch>=2.0
+adabelief-pytorch==0.2.1
+h5py>=3.8

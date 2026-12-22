@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Raw dataset downloads (see data/README.md)
+datasets/
+
+# Datasets that may not be redistributed: prepare them locally with scripts/
+data/capnobase/
+data/wesad/
+data/cohort_capnobase.csv
+data/cohort_wesad.csv
+data/prepare_summary.json
+
+# Written by the app and the training scripts
+outputs/*
+!outputs/README.txt
+work/*
+!work/README.txt
+
+# OS and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

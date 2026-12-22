@@ -1,0 +1,8 @@
+# BreathScope - run the app (Python 3.9 or newer)
+numpy>=1.23
+scipy>=1.9
+pandas>=1.5
+scikit-learn>=1.2
+matplotlib>=3.6
+plotly>=5.19
+streamlit>=1.50

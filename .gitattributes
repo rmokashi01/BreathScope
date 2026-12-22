@@ -1,0 +1,5 @@
+# Windows batch files keep CRLF line endings
+*.bat text eol=crlf
+# Binary data
+*.npz binary
+*.png binary

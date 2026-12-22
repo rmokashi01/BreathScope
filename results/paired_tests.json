@@ -1,0 +1,100 @@
+{
+  "capnobase_rate_error": {
+    "M4 vs M3": {
+      "n": 42,
+      "median_a": 6.987603224682541,
+      "median_b": 7.520997309381597,
+      "a_lower": 29,
+      "W": 231.0,
+      "p": 0.005105035822452919
+    },
+    "M4 vs M2": {
+      "n": 42,
+      "median_a": 6.987603224682541,
+      "median_b": 8.531250687304805,
+      "a_lower": 26,
+      "W": 304.0,
+      "p": 0.06513820508589095
+    },
+    "M2 vs M3": {
+      "n": 42,
+      "median_a": 8.531250687304805,
+      "median_b": 7.520997309381597,
+      "a_lower": 28,
+      "W": 302.0,
+      "p": 0.06200206764924587
+    },
+    "M1 Smart Fusion vs M4": {
+      "n": 42,
+      "median_a": 0.8333561339285716,
+      "median_b": 6.987603224682541,
+      "a_lower": 34,
+      "W": 96.0,
+      "p": 1.510313722974388e-06
+    }
+  },
+  "wesad_stress_accuracy_vs_prv_only": {
+    "PRV + M4 breathing": {
+      "n": 15,
+      "median_a": 0.8848920863309353,
+      "median_b": 0.8561151079136691,
+      "W": 42.0,
+      "p": 0.8067663226228976,
+      "a_higher": 5
+    },
+    "PRV + chest-belt breathing": {
+      "n": 15,
+      "median_a": 0.9185185185185184,
+      "median_b": 0.8561151079136691,
+      "W": 16.0,
+      "p": 0.021943664659377984,
+      "a_higher": 11
+    },
+    "PRV + M4 breathing + EDA + TEMP + ACC": {
+      "n": 15,
+      "median_a": 0.9230769230769232,
+      "median_b": 0.8561151079136691,
+      "W": 17.0,
+      "p": 0.025842854459788903,
+      "a_higher": 12
+    }
+  },
+  "stress_single_feature_auc": {
+    "rate": {
+      "belt": {
+        "auc": 0.5103,
+        "higher_in_stress": false
+      },
+      "m1": {
+        "auc": 0.5512,
+        "higher_in_stress": true
+      },
+      "m2": {
+        "auc": 0.6092,
+        "higher_in_stress": true
+      },
+      "m4": {
+        "auc": 0.6632,
+        "higher_in_stress": true
+      }
+    },
+    "interval_sd": {
+      "belt": {
+        "auc": 0.8664,
+        "higher_in_stress": true
+      },
+      "m1": {
+        "auc": 0.6172,
+        "higher_in_stress": false
+      },
+      "m2": {
+        "auc": 0.5133,
+        "higher_in_stress": false
+      },
+      "m4": {
+        "auc": 0.6265,
+        "higher_in_stress": true
+      }
+    }
+  }
+}
