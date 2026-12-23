@@ -24,7 +24,7 @@ Dr. Sanjeev J. Wagh).
 
 - **Four methods on one recording.** Three published methods and the proposed Method 4 run side by
   side, with agreement statistics and a per-recording recommendation.
-- **Honest validation across datasets.** Every learned model is trained only on BIDMC (adult ICU)
+- **Honest validation across datasets.** Every learned model of the app is trained only on BIDMC (adult ICU)
   and tested on two datasets it never saw: CapnoBase (children and adults, capnography reference)
   and WESAD (wrist sensor, stress protocol). Every number below is produced by a script in
   [`scripts/`](scripts) and stored in [`results/`](results).
@@ -115,6 +115,22 @@ how irregular the breath intervals are (AUC 0.87 for the chest belt), not in the
 All tables are in [`results/`](results) (see [`results/README.txt`](results/README.txt)) and the
 figures in [`results/figures/`](results/figures).
 
+## SimResp: trained on simulated pulse signals only
+
+The networks above learned from BIDMC, and on unseen people they tend to repeat the breathing rates
+of BIDMC. The folder [`simresp/`](simresp) takes the patients out of the training: a simulator draws
+the breathing rate and the pulse rate of every virtual patient independently, five small networks
+learn from these signals, and a confidence value says which answers to trust. The same folder has
+virtual patients with a known breathing rate, to test any other method, and all scripts and results
+of the study.
+
+```bash
+python simresp/virtual_patients.py     # true rate against the rate that each method reports
+python simresp/check_tables.py         # errors on four data sets, from the stored results
+```
+
+It is not better in every case: see the table in [`simresp/README.md`](simresp/README.md).
+
 ## Screenshots
 
 | Breathing from four methods against the capnogram | Stress probability through the WESAD protocol |
@@ -166,9 +182,10 @@ python scripts/run_pipeline.py --folder path/to/csv_files --fs 100 --column PPG 
 | [BIDMC PPG and Respiration](https://physionet.org/content/bidmc/1.0.0/) (53 adult ICU recordings) | training, 5-fold cross-validation | yes, converted copy (ODC Attribution License) |
 | [CapnoBase TBME RR Benchmark](https://doi.org/10.5683/SP2/NLB8IT) (42 children and adults) | unseen test | no, download and prepare it |
 | [WESAD](https://www.eti.uni-siegen.de/ubicomp/home/datasets/icmi18/) (15 participants, wrist and chest) | unseen test and stress detection | no, download and prepare it |
+| [MIMIC PERform](https://doi.org/10.5281/zenodo.15906524) (166 adult ICU patients, Large Testing Dataset) | unseen test, only in [`simresp/`](simresp) | no, download it |
 
 The app runs with BIDMC alone. [`data/README.md`](data/README.md) explains how to add the other
-two datasets and gives their citations.
+datasets and gives their citations.
 
 ## Reproducing the results
 
@@ -205,6 +222,8 @@ python -m pytest tests
   signals with a known answer.
 - `tests/test_numpy_parity.py`: the NumPy engine against PyTorch for all three network
   architectures (skipped when PyTorch is not installed).
+- `tests/test_simresp.py`: the simulator, SimResp on virtual patients with a known breathing rate,
+  and the stored results of the study.
 - `tests/test_app.py`: opens every page of the app headlessly and runs the analysis on each
   dataset found in `data/`.
 
@@ -218,6 +237,7 @@ models/                  trained weights (.npz), training settings (.json), BIDM
 data/                    BIDMC copy used by the app; CapnoBase and WESAD are added locally
 results/                 every validation table (CSV) and the figures
 scripts/                 data preparation, training, evaluation, figures, batch processing
+simresp/                 SimResp: simulator, trained weights, virtual patients, study scripts and results
 samples/                 two PPG files for the upload option
 tests/                   unit tests, NumPy-PyTorch parity, app smoke test
 docs/images/             screenshots used in this README
@@ -257,7 +277,7 @@ original papers of the methods and datasets you use:
 
 - My guide, **Dr. Sanjeev J. Wagh**, Principal, Government College of Engineering, Karad.
 - The creators of the datasets: BIDMC (Pimentel et al., 2017, via PhysioNet), CapnoBase (Karlen
-  et al., 2013) and WESAD (Schmidt et al., 2018).
+  et al., 2013), WESAD (Schmidt et al., 2018) and MIMIC PERform (Charlton et al., 2022).
 - The authors of the published methods: Smart Fusion (Karlen et al., 2013; see also the RRest
   toolbox, [peterhcharlton/RRest](https://github.com/peterhcharlton/RRest)), CorrEncoder (Davies and
   Mandic, 2023,

@@ -1,0 +1,1 @@
+[{"tag": "S_full_3ch_s3", "train": "sim-full-14", "arch": "rehan", "ch": [1, 2, 3], "lo": 1.0, "hi": 1.0, "noise": 1, "harmonise": 0, "seed": 503, "hop": 180, "room": 300}, {"tag": "S_full_3ch_s4", "train": "sim-full-15", "arch": "rehan", "ch": [1, 2, 3], "lo": 1.0, "hi": 1.0, "noise": 1, "harmonise": 0, "seed": 504, "hop": 180, "room": 300}]

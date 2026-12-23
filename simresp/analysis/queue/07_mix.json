@@ -1,0 +1,67 @@
+[
+ {
+  "tag": "mix_3ch_s0",
+  "train": "mix-full-11",
+  "arch": "rehan",
+  "ch": [
+   1,
+   2,
+   3
+  ],
+  "lo": 1.0,
+  "hi": 1.0,
+  "noise": 1,
+  "harmonise": 1,
+  "seed": 600,
+  "room": 300
+ },
+ {
+  "tag": "mix_3ch_s1",
+  "train": "mix-full-12",
+  "arch": "rehan",
+  "ch": [
+   1,
+   2,
+   3
+  ],
+  "lo": 1.0,
+  "hi": 1.0,
+  "noise": 1,
+  "harmonise": 1,
+  "seed": 601,
+  "room": 300
+ },
+ {
+  "tag": "mix_3ch_s2",
+  "train": "mix-full-13",
+  "arch": "rehan",
+  "ch": [
+   1,
+   2,
+   3
+  ],
+  "lo": 1.0,
+  "hi": 1.0,
+  "noise": 1,
+  "harmonise": 1,
+  "seed": 602,
+  "room": 300
+ },
+ {
+  "tag": "cv_mix_3ch",
+  "train": "mix-full-11",
+  "arch": "rehan",
+  "ch": [
+   1,
+   2,
+   3
+  ],
+  "lo": 1.0,
+  "hi": 1.0,
+  "noise": 1,
+  "harmonise": 1,
+  "seed": 600,
+  "room": 300,
+  "cv": 1
+ }
+]

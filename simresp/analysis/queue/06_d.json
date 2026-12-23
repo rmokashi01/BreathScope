@@ -1,0 +1,1 @@
+[{"tag": "cv_capno_real3", "train": "capno", "arch": "rehan", "ch": [1, 2, 3], "lo": 1.0, "hi": 1.0, "noise": 1, "harmonise": 1, "seed": 200, "cv": 1}]

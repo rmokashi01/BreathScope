@@ -17,12 +17,22 @@ data/wesad/
 data/cohort_capnobase.csv
 data/cohort_wesad.csv
 data/prepare_summary.json
+data/mimic_perform/
 
 # Written by the app and the training scripts
 outputs/*
 !outputs/README.txt
 work/*
 !work/README.txt
+
+# Written by the study scripts in simresp/
+simresp/results/*.pkl
+simresp/results/models/
+simresp/results/runs/
+simresp/results/wesad_features_*.csv
+simresp/analysis/locks/
+simresp/tex/
+simresp/weights_new/
 
 # OS and editors
 .DS_Store
