@@ -7,6 +7,7 @@
 ![Streamlit app](https://img.shields.io/badge/app-Streamlit-FF4B4B)
 ![Runs on CPU](https://img.shields.io/badge/inference-NumPy%20only-013243)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25561713.svg)](https://doi.org/10.5281/zenodo.25561713)
 
 A smartwatch or a finger clip already records the photoplethysmogram (PPG), the optical pulse
 wave. Breathing leaves three small traces in it: the baseline drifts, the beat height changes and
@@ -268,6 +269,8 @@ original papers of the methods and datasets you use:
   author  = {Mokashi, Rehan Imran},
   title   = {{BreathScope}: respiration extraction from the photoplethysmogram and multimodal stress detection},
   year    = {2026},
+  version = {1.1.0},
+  doi     = {10.5281/zenodo.25561713},
   url     = {https://github.com/rmokashi01/BreathScope},
   license = {MIT}
 }
